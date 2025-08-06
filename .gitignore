@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+
+# Environment files
+.env
+*.env
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# MySQL dumps / backups (if you generate any)
+*.sql
+*.bak
+
+# Compiled Cython files
+*.so
+
+
+# Python packaging
+*.egg-info/
+build/
+dist/
