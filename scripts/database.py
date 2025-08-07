@@ -3,6 +3,7 @@ from mysql.connector import Error
 
 def initialize_database():
     try:
+        #establishing connection with database
         mySQlDb = mysql.connector.connect(
             host = "localhost",
             user = "root",

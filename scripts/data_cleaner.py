@@ -28,9 +28,9 @@ def clean_data(df):
         Q1 = df[col].quantile(0.25)
         Q3 = df[col].quantile(0.75)
         IQR = Q3 - Q1
-        lower = Q1 - 1.5 * IQR
-        upper = Q3 + 1.5 * IQR
+        lower_cap = Q1 - 1.5 * IQR
+        upper_cap = Q3 + 1.5 * IQR
 
-        df[col] = df[col].apply(lambda x: lower if x < lower else upper if x > upper else x)
+        df[col] = df[col].apply(lambda x: lower_cap if x < lower_cap else upper_cap if x > upper_cap else x)
 
     return df
